@@ -60,6 +60,14 @@ for theme in data['$themes']:
         fg = 'button.foreground.' + ('pressed' if state == 'pressed' else 'default')
         check(fg, 'button.' + state, 4.5)
     check('text.on-accent', 'surface.accent', 4.5)
+    for state in ['resting', 'hover', 'pressed']:
+        check('button.standard.foreground', 'button.standard.background.' + state, 4.5)
+        check('text.primary', 'button.utility.background.' + state, 4.5)
+        for surface in ['surface.default', 'surface.subtle']:
+            check('button.standard.border.' + state, surface, 3)
+    check('link.hovered', 'link.hovered-background', 4.5)
+    check('link.pressed', 'link.pressed-background', 4.5)
+    check('nav-pill.selected-foreground', 'nav-pill.selected', 4.5)
     for status in ['success', 'warning', 'error', 'info']:
         for surface in ['surface.default', 'surface.subtle', 'status.' + status + '.background']:
             for role, minimum in [('text', 4.5), ('icon', 3), ('border', 3), ('default', 4.5)]:

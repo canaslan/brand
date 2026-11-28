@@ -108,6 +108,11 @@
           "$type": "color",
           "$value": "#66290A",
           "$description": "Palette primitive. Prefer semantic tokens in components."
+        },
+        "750": {
+          "$type": "color",
+          "$value": "#B33B00",
+          "$description": "Vivid accessible orange for small link text on light default and subtle surfaces. Used by link.active (light)."
         }
       },
       "purple": {
@@ -222,6 +227,28 @@
           "$type": "color",
           "$value": "#FCECEC",
           "$description": "Palette primitive. Prefer semantic tokens in components."
+        },
+        "available": {
+          "$type": "color",
+          "$value": "#14AE5C",
+          "$description": "Green for the \"Available for hire\" status dot. Decorative, always paired with a text label."
+        }
+      },
+      "orange-muted": {
+        "900": {
+          "$type": "color",
+          "$value": "#533322",
+          "$description": "Palette primitive for dark-theme standard-button fills. Prefer semantic tokens in components."
+        },
+        "925": {
+          "$type": "color",
+          "$value": "#432C20",
+          "$description": "Palette primitive for dark-theme standard-button fills. Prefer semantic tokens in components."
+        },
+        "950": {
+          "$type": "color",
+          "$value": "#33251E",
+          "$description": "Palette primitive for dark-theme standard-button fills. Prefer semantic tokens in components."
         }
       }
     }
@@ -275,7 +302,7 @@
           "pressed": {
             "$type": "color",
             "$value": "{color.grey.50}",
-            "$description": "Text and icons on button.pressed. Bind pressed foregrounds explicitly; importing tokens does not rebind components."
+            "$description": "Accessible light label on button.pressed (4.8:1). The primary button currently keeps button.foreground.default when pressed (3.6:1, below AA), by decision; switch to this token to restore AA."
           }
         },
         "hovered": {
@@ -287,6 +314,81 @@
           "$type": "color",
           "$value": "{color.orange.700}",
           "$description": "Semantic button/pressed color."
+        },
+        "standard": {
+          "background": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.orange.50}",
+              "$description": "Standard (secondary) button fill at rest."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.orange.100}",
+              "$description": "Standard button fill on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.orange.200}",
+              "$description": "Standard button fill when pressed."
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{color.grey.100}",
+              "$description": "Standard button fill when disabled."
+            }
+          },
+          "foreground": {
+            "$type": "color",
+            "$value": "{color.orange.900}",
+            "$description": "Standard button label and icon."
+          },
+          "foreground-disabled": {
+            "$type": "color",
+            "$value": "{color.grey.400}",
+            "$description": "Standard button label when disabled; exempt from contrast minimums."
+          },
+          "border": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.orange.700}",
+              "$description": "Standard button border at rest."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.orange.700}",
+              "$description": "Standard button border on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.orange.800}",
+              "$description": "Standard button border when pressed."
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{color.grey.200}",
+              "$description": "Standard button border when disabled."
+            }
+          }
+        },
+        "utility": {
+          "background": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.grey.100}",
+              "$description": "Utility (neutral) button fill at rest; border is border.control."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.grey.200}",
+              "$description": "Utility button fill on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.grey.300}",
+              "$description": "Utility button fill when pressed."
+            }
+          }
         }
       },
       "icon": {
@@ -304,23 +406,43 @@
           "$type": "color",
           "$value": "{color.grey.900}",
           "$description": "Dark foreground on orange/500 or orange/600. Use button.foreground.pressed on orange/700."
+        },
+        "positive-tertiary": {
+          "$type": "color",
+          "$value": "{color.status-primitive.available}",
+          "$description": "\"Available for hire\" status dot. Decorative; pair with a text label."
         }
       },
       "link": {
         "active": {
           "$type": "color",
-          "$value": "{color.orange.800}",
+          "$value": "{color.orange.750}",
           "$description": "Default link text on default and subtle surfaces. Underline inline links."
         },
         "hovered": {
           "$type": "color",
-          "$value": "{color.orange.900}",
-          "$description": "Hovered link text on default and subtle surfaces."
+          "$value": "{color.orange.800}",
+          "$description": "Hovered link text, on link.hovered-background or default and subtle surfaces."
         },
         "visited": {
           "$type": "color",
           "$value": "{color.purple.700}",
           "$description": "Visited link text on default and subtle surfaces."
+        },
+        "hovered-background": {
+          "$type": "color",
+          "$value": "{color.orange.50}",
+          "$description": "Soft tint behind a hovered link: a step lighter than link.pressed-background."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.orange.900}",
+          "$description": "Pressed link text, on link.pressed-background."
+        },
+        "pressed-background": {
+          "$type": "color",
+          "$value": "{color.orange.100}",
+          "$description": "Pressed link surface, giving a state change that is not colour-only."
         }
       },
       "nav-pill": {
@@ -336,8 +458,18 @@
         },
         "selected": {
           "$type": "color",
-          "$value": "{color.orange.500}",
-          "$description": "Semantic nav-pill/selected color."
+          "$value": "{color.button.standard.background.resting}",
+          "$description": "Selected nav pill fill: the standard button resting fill. Hover uses button.standard.background.hover."
+        },
+        "selected-border": {
+          "$type": "color",
+          "$value": "{color.button.standard.border.resting}",
+          "$description": "Selected nav pill border."
+        },
+        "selected-foreground": {
+          "$type": "color",
+          "$value": "{color.button.standard.foreground}",
+          "$description": "Selected nav pill label and icon."
         }
       },
       "status": {
@@ -560,7 +692,7 @@
           "pressed": {
             "$type": "color",
             "$value": "{color.grey.50}",
-            "$description": "Text and icons on button.pressed. Bind pressed foregrounds explicitly; importing tokens does not rebind components."
+            "$description": "Accessible light label on button.pressed (4.8:1). The primary button currently keeps button.foreground.default when pressed (3.6:1, below AA), by decision; switch to this token to restore AA."
           }
         },
         "hovered": {
@@ -572,6 +704,81 @@
           "$type": "color",
           "$value": "{color.orange.700}",
           "$description": "Semantic button/pressed color."
+        },
+        "standard": {
+          "background": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.orange-muted.950}",
+              "$description": "Standard (secondary) button fill at rest."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.orange-muted.925}",
+              "$description": "Standard button fill on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.orange-muted.900}",
+              "$description": "Standard button fill when pressed."
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{color.grey.800}",
+              "$description": "Standard button fill when disabled."
+            }
+          },
+          "foreground": {
+            "$type": "color",
+            "$value": "{color.orange.200}",
+            "$description": "Standard button label and icon."
+          },
+          "foreground-disabled": {
+            "$type": "color",
+            "$value": "{color.grey.500}",
+            "$description": "Standard button label when disabled; exempt from contrast minimums."
+          },
+          "border": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.orange.400}",
+              "$description": "Standard button border at rest."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.orange.300}",
+              "$description": "Standard button border on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.orange.400}",
+              "$description": "Standard button border when pressed."
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{color.grey.700}",
+              "$description": "Standard button border when disabled."
+            }
+          }
+        },
+        "utility": {
+          "background": {
+            "resting": {
+              "$type": "color",
+              "$value": "{color.grey.800}",
+              "$description": "Utility (neutral) button fill at rest; border is border.control."
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{color.grey.700}",
+              "$description": "Utility button fill on hover."
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{color.grey.600}",
+              "$description": "Utility button fill when pressed."
+            }
+          }
         }
       },
       "icon": {
@@ -589,6 +796,11 @@
           "$type": "color",
           "$value": "{color.grey.900}",
           "$description": "Dark foreground on orange/500 or orange/600. Use button.foreground.pressed on orange/700."
+        },
+        "positive-tertiary": {
+          "$type": "color",
+          "$value": "{color.status-primitive.available}",
+          "$description": "\"Available for hire\" status dot. Decorative; pair with a text label."
         }
       },
       "link": {
@@ -600,12 +812,27 @@
         "hovered": {
           "$type": "color",
           "$value": "{color.orange.400}",
-          "$description": "Hovered link text on default and subtle surfaces."
+          "$description": "Hovered link text, on link.hovered-background or default and subtle surfaces."
         },
         "visited": {
           "$type": "color",
           "$value": "{color.purple.300}",
           "$description": "Visited link text on default and subtle surfaces."
+        },
+        "hovered-background": {
+          "$type": "color",
+          "$value": "{color.orange-muted.950}",
+          "$description": "Soft tint behind a hovered link: a step lighter than link.pressed-background."
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.orange.200}",
+          "$description": "Pressed link text, on link.pressed-background."
+        },
+        "pressed-background": {
+          "$type": "color",
+          "$value": "{color.grey.800}",
+          "$description": "Pressed link surface, giving a state change that is not colour-only."
         }
       },
       "nav-pill": {
@@ -621,8 +848,18 @@
         },
         "selected": {
           "$type": "color",
-          "$value": "{color.orange.500}",
-          "$description": "Semantic nav-pill/selected color."
+          "$value": "{color.button.standard.background.resting}",
+          "$description": "Selected nav pill fill: the standard button resting fill. Hover uses button.standard.background.hover."
+        },
+        "selected-border": {
+          "$type": "color",
+          "$value": "{color.button.standard.border.resting}",
+          "$description": "Selected nav pill border."
+        },
+        "selected-foreground": {
+          "$type": "color",
+          "$value": "{color.button.standard.foreground}",
+          "$description": "Selected nav pill label and icon."
         }
       },
       "status": {

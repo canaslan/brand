@@ -2,14 +2,15 @@
 
 Public documents and resources for my design principles and visual identity.
 
-This repository includes my design principles, color system, and typography tokens. Further brand and identity documentation will be added as it is ready.
+This repository includes my design principles and the tokens for color, typography and layout. It is the source of truth for tokens in code. Design itself, including components and their guidelines, now lives in my design system on Claude, which replaces Figma; this repository is kept in step with it.
 
 ## Start here
 
 - [Design principles](principles.md): beliefs that guide my work.
 - [Visual identity](identity/README.md): visual direction and identity resources.
 - [Color](identity/color/README.md): palette, semantic tokens, import guidance, and validation.
-- [Typography](identity/typography/README.md): typefaces, shared tokens, and units.
+- [Typography](identity/typography/README.md): typefaces, shared tokens, fluid sizes, and units.
+- [Layout](identity/layout/README.md): spacing, radius, borders, icon sizes, viewports, and the page grid.
 
 ## Repository structure
 
@@ -49,7 +50,7 @@ python3 identity/color/validate.py
 
 Commit the regenerated contrast report with token changes. Any future CSS or other platform exports should be generated from the token source rather than maintained as separate palettes.
 
-Add logos, imagery, or component documentation when those resources exist. A separate component design system is not part of v1.0. Use lowercase, hyphen-separated filenames and relative Markdown links between documents.
+Add imagery when it exists. Component documentation lives in the design system; keep only tokens and brand guidance here. Use lowercase, hyphen-separated filenames and relative Markdown links between documents.
 
 ## License
 

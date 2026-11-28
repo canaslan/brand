@@ -32,6 +32,19 @@ The original export notes describe four `status/<name>` foreground tokens becomi
 - Four statuses now have separate text, icon, border, background, and compatibility foreground roles. New primitive shades provide theme-specific readable status colors.
 - Original orange, grey, and status primitives are preserved. Duplicate primitive modes are represented once in Base.
 
+## Additions (November 2026)
+
+Synced from the Can Aslan design system:
+
+- **New primitives:** `orange/750`, `orange-muted/900`, `/925` and `/950`, and `status-primitive/available`.
+- **Links:** `link.active` is orange-750 in light and `link.hovered` orange-800. New: `link.hovered-background`, `link.pressed` and `link.pressed-background`.
+- **Buttons:** standard (secondary) button tokens `button.standard.*`, and utility button fills `button.utility.background.*`. The utility border is `border.control`.
+- **Navigation:** the selected pill now uses the standard button's resting fill, with `nav-pill.selected-border` and `nav-pill.selected-foreground`.
+- **Status dot:** `icon.positive-tertiary` for the "Available for hire" dot.
+- **Validation:** the validator now also checks the standard and utility buttons, link hover and pressed backgrounds, and the selected pill (178 checks, 0 failures).
+
+`button.foreground.pressed` stays the accessible label on orange-700 (4.8:1). The primary button currently keeps the dark `button.foreground.default` when pressed (3.6:1), by decision.
+
 ## Required component bindings
 
 Importing JSON does not migrate or rebind existing Figma or Penpot components. Apply `color.button.foreground.default` to both button labels and icons in default/hovered states, and `color.button.foreground.pressed` in pressed states. Existing `text.on-accent` stays dark and must not be used on orange/700. Use `border.control` where a visible boundary identifies a control, and status role tokens for their documented purposes.

@@ -1,7 +1,7 @@
 {
   "method": "WCAG 2 relative luminance, opaque sRGB; compare unrounded ratios.",
   "scope": "Declared default/subtle, status, and button pairs only; not a full UI accessibility audit.",
-  "checks": 148,
+  "checks": 178,
   "failures": 0,
   "results": [
     {
@@ -48,9 +48,9 @@
       "theme": "Light",
       "foreground": "link.active",
       "background": "surface.default",
-      "foregroundHex": "#933506",
+      "foregroundHex": "#B33B00",
       "backgroundHex": "#F7F6F3",
-      "ratio": 7.0596,
+      "ratio": 5.4855,
       "minimum": 4.5,
       "pass": true
     },
@@ -58,9 +58,9 @@
       "theme": "Light",
       "foreground": "link.hovered",
       "background": "surface.default",
-      "foregroundHex": "#66290A",
+      "foregroundHex": "#933506",
       "backgroundHex": "#F7F6F3",
-      "ratio": 10.3001,
+      "ratio": 7.0596,
       "minimum": 4.5,
       "pass": true
     },
@@ -158,9 +158,9 @@
       "theme": "Light",
       "foreground": "link.active",
       "background": "surface.subtle",
-      "foregroundHex": "#933506",
+      "foregroundHex": "#B33B00",
       "backgroundHex": "#E5E3DF",
-      "ratio": 5.9527,
+      "ratio": 4.6254,
       "minimum": 4.5,
       "pass": true
     },
@@ -168,9 +168,9 @@
       "theme": "Light",
       "foreground": "link.hovered",
       "background": "surface.subtle",
-      "foregroundHex": "#66290A",
+      "foregroundHex": "#933506",
       "backgroundHex": "#E5E3DF",
-      "ratio": 8.6852,
+      "ratio": 5.9527,
       "minimum": 4.5,
       "pass": true
     },
@@ -261,6 +261,156 @@
       "foregroundHex": "#131210",
       "backgroundHex": "#EB4E00",
       "ratio": 5.0122,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.resting",
+      "foregroundHex": "#66290A",
+      "backgroundHex": "#FFF1EB",
+      "ratio": 10.0894,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "text.primary",
+      "background": "button.utility.background.resting",
+      "foregroundHex": "#131210",
+      "backgroundHex": "#E5E3DF",
+      "ratio": 14.6072,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.resting",
+      "background": "surface.default",
+      "foregroundHex": "#C24100",
+      "backgroundHex": "#F7F6F3",
+      "ratio": 4.7979,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.resting",
+      "background": "surface.subtle",
+      "foregroundHex": "#C24100",
+      "backgroundHex": "#E5E3DF",
+      "ratio": 4.0456,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.hover",
+      "foregroundHex": "#66290A",
+      "backgroundHex": "#FFD6C2",
+      "ratio": 8.2955,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "text.primary",
+      "background": "button.utility.background.hover",
+      "foregroundHex": "#131210",
+      "backgroundHex": "#CCC9C3",
+      "ratio": 11.3312,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.hover",
+      "background": "surface.default",
+      "foregroundHex": "#C24100",
+      "backgroundHex": "#F7F6F3",
+      "ratio": 4.7979,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.hover",
+      "background": "surface.subtle",
+      "foregroundHex": "#C24100",
+      "backgroundHex": "#E5E3DF",
+      "ratio": 4.0456,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.pressed",
+      "foregroundHex": "#66290A",
+      "backgroundHex": "#FFB894",
+      "ratio": 6.645,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "text.primary",
+      "background": "button.utility.background.pressed",
+      "foregroundHex": "#131210",
+      "backgroundHex": "#B1AEA7",
+      "ratio": 8.4531,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.pressed",
+      "background": "surface.default",
+      "foregroundHex": "#933506",
+      "backgroundHex": "#F7F6F3",
+      "ratio": 7.0596,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "button.standard.border.pressed",
+      "background": "surface.subtle",
+      "foregroundHex": "#933506",
+      "backgroundHex": "#E5E3DF",
+      "ratio": 5.9527,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "link.hovered",
+      "background": "link.hovered-background",
+      "foregroundHex": "#933506",
+      "backgroundHex": "#FFF1EB",
+      "ratio": 6.9151,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "link.pressed",
+      "background": "link.pressed-background",
+      "foregroundHex": "#66290A",
+      "backgroundHex": "#FFD6C2",
+      "ratio": 8.2955,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Light",
+      "foreground": "nav-pill.selected-foreground",
+      "background": "nav-pill.selected",
+      "foregroundHex": "#66290A",
+      "backgroundHex": "#FFF1EB",
+      "ratio": 10.0894,
       "minimum": 4.5,
       "pass": true
     },
@@ -1001,6 +1151,156 @@
       "foregroundHex": "#131210",
       "backgroundHex": "#EB4E00",
       "ratio": 5.0122,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.resting",
+      "foregroundHex": "#FFB894",
+      "backgroundHex": "#33251E",
+      "ratio": 8.8024,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "text.primary",
+      "background": "button.utility.background.resting",
+      "foregroundHex": "#F7F6F3",
+      "backgroundHex": "#2C2A26",
+      "ratio": 13.2522,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.resting",
+      "background": "surface.default",
+      "foregroundHex": "#FF7E3D",
+      "backgroundHex": "#131210",
+      "ratio": 7.4028,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.resting",
+      "background": "surface.subtle",
+      "foregroundHex": "#FF7E3D",
+      "backgroundHex": "#1E1C19",
+      "ratio": 6.7218,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.hover",
+      "foregroundHex": "#FFB894",
+      "backgroundHex": "#432C20",
+      "ratio": 7.7392,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "text.primary",
+      "background": "button.utility.background.hover",
+      "foregroundHex": "#F7F6F3",
+      "backgroundHex": "#47443E",
+      "ratio": 8.978,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.hover",
+      "background": "surface.default",
+      "foregroundHex": "#FF9966",
+      "backgroundHex": "#131210",
+      "ratio": 8.9154,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.hover",
+      "background": "surface.subtle",
+      "foregroundHex": "#FF9966",
+      "backgroundHex": "#1E1C19",
+      "ratio": 8.0952,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.foreground",
+      "background": "button.standard.background.pressed",
+      "foregroundHex": "#FFB894",
+      "backgroundHex": "#533322",
+      "ratio": 6.7237,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "text.primary",
+      "background": "button.utility.background.pressed",
+      "foregroundHex": "#F7F6F3",
+      "backgroundHex": "#625F58",
+      "ratio": 5.8934,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.pressed",
+      "background": "surface.default",
+      "foregroundHex": "#FF7E3D",
+      "backgroundHex": "#131210",
+      "ratio": 7.4028,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "button.standard.border.pressed",
+      "background": "surface.subtle",
+      "foregroundHex": "#FF7E3D",
+      "backgroundHex": "#1E1C19",
+      "ratio": 6.7218,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "link.hovered",
+      "background": "link.hovered-background",
+      "foregroundHex": "#FF7E3D",
+      "backgroundHex": "#33251E",
+      "ratio": 5.8307,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "link.pressed",
+      "background": "link.pressed-background",
+      "foregroundHex": "#FFB894",
+      "backgroundHex": "#2C2A26",
+      "ratio": 8.5495,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "Dark",
+      "foreground": "nav-pill.selected-foreground",
+      "background": "nav-pill.selected",
+      "foregroundHex": "#FFB894",
+      "backgroundHex": "#33251E",
+      "ratio": 8.8024,
       "minimum": 4.5,
       "pass": true
     },
