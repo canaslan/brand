@@ -27,8 +27,9 @@ flowchart LR
     n6 --> n7["layout.tokens.json"]
     n1 --> n8["typography/"]
     n8 --> n9["typography.tokens.json"]
-    n0 --> n10["LICENSE"]
-    n0 --> n11["principles.md"]
+    n0 --> n10["AGENTS.md"]
+    n0 --> n11["LICENSE"]
+    n0 --> n12["principles.md"]
 ```
 <!-- diagram:end -->
 
